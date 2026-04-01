@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Container */
+.container {
+  width: 420px;
+  padding: 25px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+  color: white;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+}
+
+/* Input */
+.input-box {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-box input,
+.input-box button {
+  margin: 6px 0;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+/* Button */
+button {
+  background: linear-gradient(to right, #0072ff, #00c6ff);
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Filters */
+.filters {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.filters button {
+  margin: 5px;
+}
+
+/* Task list */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+li {
+  background: rgba(255,255,255,0.1);
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.actions button {
+  margin-left: 5px;
+}
+
+.delete { background: red; }
+.edit { background: orange; }
